@@ -1,0 +1,4 @@
+#!/usr/bin/env php
+
+php artisan migrate:refresh
+php artisan db:seed AdminOnlySeeder
